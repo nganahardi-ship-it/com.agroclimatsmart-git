@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\xampp\htdocs\AgroClimat_Smart\phpunit.dist.xml" tests="5" assertions="4" errors="0" failures="0" skipped="2" time="0.016648">
+    <testsuite name="App" tests="5" assertions="4" errors="0" failures="0" skipped="2" time="0.016648">
+      <testsuite name="ExampleDatabaseTest" file="C:\xampp\htdocs\AgroClimat_Smart\tests\database\ExampleDatabaseTest.php" tests="2" assertions="0" errors="0" failures="0" skipped="2" time="0.000000">
+        <testcase name="testModelFindAll" file="C:\xampp\htdocs\AgroClimat_Smart\tests\database\ExampleDatabaseTest.php" line="17" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="0" time="0.000000">
+          <skipped/>
+        </testcase>
+        <testcase name="testSoftDeleteLeavesRow" file="C:\xampp\htdocs\AgroClimat_Smart\tests\database\ExampleDatabaseTest.php" line="28" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="0" time="0.000000">
+          <skipped/>
+        </testcase>
+      </testsuite>
+      <testsuite name="ExampleSessionTest" file="C:\xampp\htdocs\AgroClimat_Smart\tests\session\ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.002823">
+        <testcase name="testSessionSimple" file="C:\xampp\htdocs\AgroClimat_Smart\tests\session\ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.002823"/>
+      </testsuite>
+      <testsuite name="HealthTest" file="C:\xampp\htdocs\AgroClimat_Smart\tests\unit\HealthTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.013825">
+        <testcase name="testIsDefinedAppPath" file="C:\xampp\htdocs\AgroClimat_Smart\tests\unit\HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.001828"/>
+        <testcase name="testBaseUrlHasBeenSet" file="C:\xampp\htdocs\AgroClimat_Smart\tests\unit\HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="2" time="0.011997"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

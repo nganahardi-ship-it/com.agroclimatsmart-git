@@ -1,0 +1,17 @@
+{
+  "name": "AgroClimat Smart",
+  "short_name": "AgroClimat",
+  "description": "Gestion agricole moderne pour exploiter, suivre et piloter votre activité.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f1",
+  "theme_color": "#1d4d35",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
